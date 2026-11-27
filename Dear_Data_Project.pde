@@ -171,8 +171,6 @@ void displayTooltip(Record record)
 	rectMode(CORNER);
 	rect(cornerX, cornerY, 150, fontSize * 3 + 10, isLow ? 10 : 0, 10, 10, isLow ? 0 : 10);
 
-
-
 	// Display Information
 	fill(color(unhex(enumColors.get(record.type))));
 	textAlign(LEFT, TOP);
