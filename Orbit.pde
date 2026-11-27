@@ -30,7 +30,7 @@ class Orbit
       }
       record.draw();
     }
-    
+
     if (recordOnTop != null) recordOnTop.draw();
   }
 }

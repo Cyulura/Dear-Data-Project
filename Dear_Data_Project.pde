@@ -165,7 +165,7 @@ void displayTooltip(Record record)
 	float cornerX = mouseX + tooltipPadding;
 	float cornerY = mouseY + (isLow ? -tooltipPadding - 40 : tooltipPadding);
 
-	color recordColor = getRecordColor(record);
+	color recordColor = getRecordColor(record.type);
 
 	fill(brightness(recordColor) > 200 ? 30 : 200, 200);
 	rectMode(CORNER);
@@ -187,9 +187,9 @@ void displayTooltip(Record record)
 	text(String.format("Time seen: %s", record.clockTime), cornerX + 5, cornerY + 5 + fontSize * 2);
 }
 
-color getRecordColor(Record record)
+color getRecordColor(RecordType type)
 {
-	return color(unhex(enumColors.get(record.type)));
+	return color(unhex(enumColors.get(type)));
 }
 
 void mouseMoved()

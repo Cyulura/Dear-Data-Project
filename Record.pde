@@ -61,7 +61,7 @@ class Record
       noStroke();
 
 
-      color recordColor = getRecordColor(this);
+      color recordColor = getRecordColor(type);
       fill(recordColor);
 
       if (highlight)
